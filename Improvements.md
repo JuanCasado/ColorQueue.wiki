@@ -1,0 +1,1 @@
+The next step will be to support firebase functionality.
